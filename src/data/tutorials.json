@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "tut-clash-verge-setup",
+    "slug": "clash-verge-rev-setup-guide",
+    "category": "tutorials",
+    "platform": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "name": "Clash Verge Rev",
+    "title": "2026 Clash Verge Rev 客户端安装、订阅导入与 TUN 模式完整配置教程｜爱机场",
+    "description": "面向 Windows、macOS 与 Linux 用户的 Clash Verge Rev 纯净中立配置教程：涵盖官方 Release 下载校验、通用订阅链接导入、系统代理与 TUN 模式切换、分流规则自动更新、内核版本选择，以及常见节点超时与 DNS 污染连接故障排查完整步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+    "officialLabel": "前往 GitHub 官方下载",
+    "steps": [
+      "前往官方 GitHub Releases 页面下载对应系统架构（Windows x64 / macOS Apple Silicon）的安装包。",
+      "安装并启动客户端后，进入左侧「订阅」栏，粘贴服务商提供的通用订阅链接并点击导入。",
+      "在「设置」中开启「系统代理」；如需接管终端或游戏流量，建议开启「TUN 模式」并安装服务模式。"
+    ],
+    "keywords": [
+      "Clash Verge Rev",
+      "客户端教程",
+      "订阅导入",
+      "TUN 模式"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "clash-verge-rev",
+    "overview": "面向 Windows、macOS 与 Linux 用户的 Clash Verge Rev 纯净中立配置教程：涵盖官方 Release 下载校验、通用订阅链接导入、系统代理与 TUN 模式切换、分流规则自动更新、内核版本选择，以及常见节点超时与 DNS 污染连接故障排查完整步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Clash Verge Rev 需要付费吗？",
+        "answer": "不需要。开源免费软件，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "shadowrocket-ios-setup-guide",
+      "speedtest-ookla-guide"
+    ]
+  },
+  {
+    "id": "tut-shadowrocket-setup",
+    "slug": "shadowrocket-ios-setup-guide",
+    "category": "tutorials",
+    "platform": [
+      "iOS"
+    ],
+    "name": "Shadowrocket",
+    "title": "2026 Shadowrocket 小火箭 iOS 安装、订阅导入与分流规则配置教程｜爱机场",
+    "description": "面向 iPhone 与 iPad 用户的 Shadowrocket 纯净中立配置教程：涵盖外区 App Store 账户安全下载、通用订阅链接一键导入、全局路由与配置模式切换、延迟测试及常见连接超时排查步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "officialUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+    "officialLabel": "前往 App Store 官方下载",
+    "steps": [
+      "在 iOS 设备登录合规外区 Apple ID，通过 App Store 搜索并下载 Shadowrocket。",
+      "打开 App 后点击右上角「+」号，类型选择 Subscribe，粘贴通用订阅链接并保存。",
+      "将「全局路由」设置为「配置」，点击首页连通性测试确认节点可用后开启开关。"
+    ],
+    "keywords": [
+      "Shadowrocket",
+      "iOS 客户端",
+      "订阅导入",
+      "小火箭教程"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "shadowrocket",
+    "overview": "面向 iPhone 与 iPad 用户的 Shadowrocket 纯净中立配置教程：涵盖外区 App Store 账户安全下载、通用订阅链接一键导入、全局路由与配置模式切换、延迟测试及常见连接超时排查步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Shadowrocket 需要付费吗？",
+        "answer": "需要。外区 App Store 一次性买断制付费应用，具体价格以官方页面实时显示为准。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "speedtest-ookla-guide",
+      "cloudflare-speed-test-guide"
+    ]
+  },
+  {
+    "id": "tool-speedtest",
+    "slug": "speedtest-ookla-guide",
+    "category": "tools",
+    "name": "Speedtest by Ookla",
+    "title": "2026 Speedtest by Ookla 全球节点带宽测速与延迟诊断使用教程｜爱机场",
+    "description": "Speedtest by Ookla 测速工具使用教程：教你一键测试当前代理节点的下载速率、上传带宽与基础 Ping 延迟，对比直连与代理差异，准确评估日常网页与大文件传输体验，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。",
+    "officialUrl": "https://www.speedtest.net/",
+    "officialLabel": "打开 Speedtest 官网测速",
+    "steps": [
+      "连接目标代理节点后打开 Speedtest 官网，系统会自动匹配最近的测试服务器。",
+      "点击页面中央「GO」按钮开始测试，等待下载（Download）与上传（Upload）跑完。",
+      "重点对比直连与开启代理后的下行带宽（Mbps）及 Ping 延迟变化。"
+    ],
+    "keywords": [
+      "Speedtest",
+      "带宽测速",
+      "延迟诊断"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "speedtest",
+    "overview": "Speedtest by Ookla 测速工具使用教程：教你一键测试当前代理节点的下载速率、上传带宽与基础 Ping 延迟，对比直连与代理差异，准确评估日常网页与大文件传输体验，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://www.speedtest.net/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://www.speedtest.net/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Speedtest by Ookla 需要付费吗？",
+        "answer": "不需要。网页版免费使用，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://www.speedtest.net/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://www.speedtest.net/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "cloudflare-speed-test-guide",
+      "fast-com-streaming-speed-guide"
+    ]
+  },
+  {
+    "id": "tool-cf-speed",
+    "slug": "cloudflare-speed-test-guide",
+    "category": "tools",
+    "name": "Cloudflare Speed Test",
+    "title": "2026 Cloudflare Speed Test 线路抖动（Jitter）与丢包率测试教程｜爱机场",
+    "description": "Cloudflare Speed Test 官方测速工具使用教程：通过检测网络延迟抖动（Jitter）、丢包率（Packet Loss）与多包大小吞吐表现，直观判断当前代理线路是否稳定，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://speed.cloudflare.com/",
+    "officialLabel": "打开 Cloudflare Speed Test",
+    "steps": [
+      "保持代理连接状态，直接访问 speed.cloudflare.com，页面会自动开始多轮测试。",
+      "重点查看 Jitter（抖动）数值，数值越低说明线路越稳定、不易卡顿。",
+      "确认 Packet Loss（丢包率）为 0%，若出现持续丢包建议切换备用节点。"
+    ],
+    "keywords": [
+      "Cloudflare Speed Test",
+      "CF 测速",
+      "丢包率",
+      "网络抖动"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "cloudflare-speed",
+    "overview": "Cloudflare Speed Test 官方测速工具使用教程：通过检测网络延迟抖动（Jitter）、丢包率（Packet Loss）与多包大小吞吐表现，直观判断当前代理线路是否稳定，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://speed.cloudflare.com/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://speed.cloudflare.com/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Cloudflare Speed Test 需要付费吗？",
+        "answer": "不需要。免费在线工具，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://speed.cloudflare.com/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://speed.cloudflare.com/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "fast-com-streaming-speed-guide",
+      "scamalytics-ip-purity-guide"
+    ]
+  },
+  {
+    "id": "tool-fast",
+    "slug": "fast-com-streaming-speed-guide",
+    "category": "tools",
+    "name": "Fast.com",
+    "title": "2026 Fast.com Netflix 流媒体实际下行带宽测速使用教程｜爱机场",
+    "description": "Fast.com 测速工具使用教程：由 Netflix 官方提供，打开即测，专门用于评估当前代理节点观看 4K/HDR 高清流媒体视频时的真实下行速度，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。提供完整步骤参考。",
+    "officialUrl": "https://fast.com/",
+    "officialLabel": "打开 Fast.com 测速",
+    "steps": [
+      "开启代理并切换到目标流媒体节点后，直接访问 fast.com。",
+      "页面会自动测出当前到 Netflix CDN 的实际下行速率（Mbps）。",
+      "一般稳定超过 25 Mbps 即可流畅播放 4K 超高清视频。"
+    ],
+    "keywords": [
+      "Fast.com",
+      "流媒体测速",
+      "Netflix 测速"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "fast-com",
+    "overview": "Fast.com 测速工具使用教程：由 Netflix 官方提供，打开即测，专门用于评估当前代理节点观看 4K/HDR 高清流媒体视频时的真实下行速度，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://fast.com/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://fast.com/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Fast.com 需要付费吗？",
+        "answer": "不需要。免费在线工具，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://fast.com/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://fast.com/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "scamalytics-ip-purity-guide",
+      "browserleaks-webrtc-ip-guide"
+    ]
+  },
+  {
+    "id": "tool-scamalytics",
+    "slug": "scamalytics-ip-purity-guide",
+    "category": "tools",
+    "name": "Scamalytics",
+    "title": "2026 Scamalytics 节点出口 IP 纯净度与欺诈分值检测使用教程｜爱机场",
+    "description": "Scamalytics IP 纯净度检测教程：教你查询当前代理节点出口 IP 的欺诈风险评分（Fraud Score）与归属类型，判断节点是否干净、是否容易触发 Google 验证码或 AI 风控，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://scamalytics.com/ip",
+    "officialLabel": "打开 Scamalytics 检测",
+    "steps": [
+      "连接代理后打开 Scamalytics 页面，系统会自动识别你当前的出口 IP。",
+      "查看页面显示的 Fraud Score（欺诈分值），分值越低（建议低于 30）代表 IP 越干净。",
+      "若分值过高且频繁弹出人机验证，建议更换同地区的其他节点。"
+    ],
+    "keywords": [
+      "Scamalytics",
+      "IP 纯净度",
+      "欺诈分值"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "scamalytics",
+    "overview": "Scamalytics IP 纯净度检测教程：教你查询当前代理节点出口 IP 的欺诈风险评分（Fraud Score）与归属类型，判断节点是否干净、是否容易触发 Google 验证码或 AI 风控，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://scamalytics.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://scamalytics.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Scamalytics 需要付费吗？",
+        "answer": "不需要。网页版基础查询免费，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://scamalytics.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://scamalytics.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "browserleaks-webrtc-ip-guide",
+      "dnsleaktest-guide"
+    ]
+  },
+  {
+    "id": "tool-browserleaks",
+    "slug": "browserleaks-webrtc-ip-guide",
+    "category": "tools",
+    "name": "BrowserLeaks",
+    "title": "2026 BrowserLeaks 浏览器 IP 与 WebRTC 泄漏检测使用教程｜爱机场",
+    "description": "BrowserLeaks 防泄漏检测教程：教你检查浏览器是否通过 WebRTC 暴露本地真实运营商 IP，帮助高隐私需求用户排查并修复代理环境下的真实 IP 泄漏问题，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。",
+    "officialUrl": "https://browserleaks.com/ip",
+    "officialLabel": "打开 BrowserLeaks 检测",
+    "steps": [
+      "开启代理后访问 browserleaks.com/ip，查看页面显示的 IP Address 是否为节点 IP。",
+      "继续点击页面中的 WebRTC Leak Test，确认列表内未出现本地真实 IP。",
+      "若发现 WebRTC 泄漏，可在浏览器扩展或客户端开启 TUN 模式进行拦截。"
+    ],
+    "keywords": [
+      "BrowserLeaks",
+      "WebRTC 泄漏",
+      "防泄漏检测"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "browserleaks",
+    "overview": "BrowserLeaks 防泄漏检测教程：教你检查浏览器是否通过 WebRTC 暴露本地真实运营商 IP，帮助高隐私需求用户排查并修复代理环境下的真实 IP 泄漏问题，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://browserleaks.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://browserleaks.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "BrowserLeaks 需要付费吗？",
+        "answer": "不需要。免费在线检测，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://browserleaks.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://browserleaks.com/ip",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "dnsleaktest-guide",
+      "loyalsoldier-v2ray-rules-dat-guide"
+    ]
+  },
+  {
+    "id": "tool-dnsleaktest",
+    "slug": "dnsleaktest-guide",
+    "category": "tools",
+    "name": "DNSLeakTest",
+    "title": "2026 DNSLeakTest DNS 解析归属与防泄漏排查使用教程｜爱机场",
+    "description": "DNSLeakTest 检测工具使用教程：教你排查开启代理后 DNS 请求是否仍走本地运营商，解决因 DNS 泄漏或污染导致的网站无法打开、分流失效等常见问题，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。提供完整步骤参考。",
+    "officialUrl": "https://www.dnsleaktest.com/",
+    "officialLabel": "打开 DNSLeakTest 检测",
+    "steps": [
+      "连接代理后打开 dnsleaktest.com，点击「Standard test」开始标准检测。",
+      "等待几秒查看返回的 DNS 服务器列表，确认归属地与当前代理节点一致。",
+      "若列表中出现国内运营商 DNS，请在客户端开启 Fake-IP 或远程 DNS 解析。"
+    ],
+    "keywords": [
+      "DNSLeakTest",
+      "DNS 泄漏",
+      "DNS 排查"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "dnsleaktest",
+    "overview": "DNSLeakTest 检测工具使用教程：教你排查开启代理后 DNS 请求是否仍走本地运营商，解决因 DNS 泄漏或污染导致的网站无法打开、分流失效等常见问题，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://www.dnsleaktest.com/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://www.dnsleaktest.com/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "DNSLeakTest 需要付费吗？",
+        "answer": "不需要。免费在线检测，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://www.dnsleaktest.com/",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://www.dnsleaktest.com/",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "loyalsoldier-v2ray-rules-dat-guide",
+      "acl4ssr-clash-rules-guide"
+    ]
+  },
+  {
+    "id": "tool-v2ray-rules",
+    "slug": "loyalsoldier-v2ray-rules-dat-guide",
+    "category": "tools",
+    "name": "Loyalsoldier/v2ray-rules-dat",
+    "title": "2026 Loyalsoldier/v2ray-rules-dat 开源 GeoIP 与 GeoSite 规则库教程｜爱机场",
+    "description": "Loyalsoldier/v2ray-rules-dat 开源规则库使用教程：教你如何在 Clash Verge Rev 与 Mihomo 内核中配置自动更新增强版 GeoIP 与 GeoSite 数据库，实现更精准的国内外分流，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "officialUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+    "officialLabel": "前往 GitHub 规则库",
+    "steps": [
+      "打开项目 GitHub 主页或 Releases，获取 geoip.dat 与 geosite.dat 的最新直链。",
+      "在 Clash Verge Rev / Mihomo 设置的「GeoData 更新源」中填入对应规则地址。",
+      "点击立即更新并重启内核，即可享受每日自动同步的精准分流规则。"
+    ],
+    "keywords": [
+      "v2ray-rules-dat",
+      "GeoIP",
+      "GeoSite",
+      "分流规则"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "v2ray-rules-dat",
+    "overview": "Loyalsoldier/v2ray-rules-dat 开源规则库使用教程：教你如何在 Clash Verge Rev 与 Mihomo 内核中配置自动更新增强版 GeoIP 与 GeoSite 数据库，实现更精准的国内外分流，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Loyalsoldier/v2ray-rules-dat 需要付费吗？",
+        "answer": "不需要。开源免费规则库，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "acl4ssr-clash-rules-guide",
+      "mihomo-party-clash-party-guide"
+    ]
+  },
+  {
+    "id": "tool-acl4ssr",
+    "slug": "acl4ssr-clash-rules-guide",
+    "category": "tools",
+    "name": "ACL4SSR",
+    "title": "2026 ACL4SSR Clash 通用分流规则集与策略组配置使用教程｜爱机场",
+    "description": "ACL4SSR 规则集使用教程：介绍最经典的 Clash 分流规则结构，包括国内直连、流媒体、AI 工具与广告拦截策略组的使用方法，帮助新手快速理解分流逻辑，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。提供完整步骤参考。",
+    "officialUrl": "https://github.com/ACL4SSR/ACL4SSR",
+    "officialLabel": "前往 GitHub 规则集",
+    "steps": [
+      "访问 ACL4SSR GitHub 仓库，根据需求选择精简版（Mini）或全分组版（Full）规则。",
+      "在客户端配置文件的 `rule-providers` 中引用对应的 `.list` 规则文件。",
+      "在「代理」面板中为不同策略组（如流媒体、AI 服务）分别指定最优节点。"
+    ],
+    "keywords": [
+      "ACL4SSR",
+      "Clash 规则",
+      "策略组"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-01T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "acl4ssr",
+    "overview": "ACL4SSR 规则集使用教程：介绍最经典的 Clash 分流规则结构，包括国内直连、流媒体、AI 工具与广告拦截策略组的使用方法，帮助新手快速理解分流逻辑，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/ACL4SSR/ACL4SSR",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/ACL4SSR/ACL4SSR",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "ACL4SSR 需要付费吗？",
+        "answer": "不需要。开源免费规则集，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/ACL4SSR/ACL4SSR",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/ACL4SSR/ACL4SSR",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "mihomo-party-clash-party-guide",
+      "clash-mi-setup-guide"
+    ]
+  },
+  {
+    "id": "tut-mihomo-party",
+    "slug": "mihomo-party-clash-party-guide",
+    "category": "tutorials",
+    "platform": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "name": "Clash Party (Mihomo Party)",
+    "title": "2026 Clash Party (Mihomo Party) 桌面端安装、订阅导入与规则配置教程｜爱机场",
+    "description": "面向 Windows、macOS 与 Linux 用户的 Clash Party (Mihomo Party) 纯净中立配置教程：涵盖官方 Release 下载、开箱即用订阅导入、TUN 虚拟网卡开启与常见连接故障排查完整步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "officialUrl": "https://github.com/mihomo-party-org/clash-party/releases",
+    "officialLabel": "前往 GitHub 官方下载",
+    "steps": [
+      "前往官方 GitHub Releases 页面下载对应系统版本的 Clash Party 安装包。",
+      "启动后在「订阅管理」中粘贴服务商提供的 Clash 订阅链接并更新。",
+      "在「设置」中按需开启系统代理或虚拟网卡（TUN）模式，确认状态正常即可使用。"
+    ],
+    "keywords": [
+      "Clash Party",
+      "Mihomo Party",
+      "桌面端教程",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-02T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "mihomo-party",
+    "overview": "面向 Windows、macOS 与 Linux 用户的 Clash Party (Mihomo Party) 纯净中立配置教程：涵盖官方 Release 下载、开箱即用订阅导入、TUN 虚拟网卡开启与常见连接故障排查完整步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/mihomo-party-org/clash-party/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/mihomo-party-org/clash-party/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Clash Party (Mihomo Party) 需要付费吗？",
+        "answer": "不需要。开源免费软件，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/mihomo-party-org/clash-party/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/mihomo-party-org/clash-party/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "clash-mi-setup-guide",
+      "clash-meta-for-android-setup-guide"
+    ]
+  },
+  {
+    "id": "tut-clash-mi",
+    "slug": "clash-mi-setup-guide",
+    "category": "tutorials",
+    "platform": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "name": "Clash Mi（免费）",
+    "title": "2026 Clash Mi 全平台客户端安装、订阅导入与轻量配置使用教程｜爱机场",
+    "description": "面向 Windows、macOS、Android 与 iOS 用户的 Clash Mi 纯净中立配置教程：基于 Mihomo 内核，涵盖多端官方安装包获取、订阅链接一键导入、代理模式切换与常见问题排查步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "officialUrl": "https://github.com/KaringX/clashmi/releases",
+    "officialLabel": "前往 GitHub 官方下载",
+    "steps": [
+      "在 GitHub Releases 选择对应平台（Windows / macOS / Android APK）下载安装。",
+      "打开 Clash Mi 进入「配置」页，粘贴通用订阅链接并拉取节点列表。",
+      "返回首页选择「规则」模式并开启连接开关，即可自动分流国内外流量。"
+    ],
+    "keywords": [
+      "Clash Mi",
+      "全平台客户端",
+      "Mihomo",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-02T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "clash-mi",
+    "overview": "面向 Windows、macOS、Android 与 iOS 用户的 Clash Mi 纯净中立配置教程：基于 Mihomo 内核，涵盖多端官方安装包获取、订阅链接一键导入、代理模式切换与常见问题排查步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/KaringX/clashmi/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/KaringX/clashmi/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Clash Mi（免费） 需要付费吗？",
+        "answer": "不需要。开源免费软件，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/KaringX/clashmi/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/KaringX/clashmi/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "clash-meta-for-android-setup-guide",
+      "sing-box-client-setup-guide"
+    ]
+  },
+  {
+    "id": "tut-cmfa-android",
+    "slug": "clash-meta-for-android-setup-guide",
+    "category": "tutorials",
+    "platform": [
+      "Android"
+    ],
+    "name": "Clash Meta for Android",
+    "title": "2026 Clash Meta for Android 安卓客户端安装与订阅配置完整教程｜爱机场",
+    "description": "面向安卓手机与平板用户的 Clash Meta for Android 纯净中立配置教程：涵盖官方 APK 下载校验、URL 订阅导入、自动更新设置、分应用代理与常见连接超时排查完整步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+    "officialLabel": "前往 GitHub 官方下载",
+    "steps": [
+      "从 GitHub Releases 下载最新 arm64-v8a 架构 APK 并完成安装。",
+      "点击「配置」→「新配置」→「从 URL 导入」，填入订阅链接并保存。",
+      "回到主界面选中刚导入的配置，点击「已停止」按钮启动代理服务。"
+    ],
+    "keywords": [
+      "Clash Meta for Android",
+      "安卓客户端",
+      "APK 下载",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-02T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "cmfa-android",
+    "overview": "面向安卓手机与平板用户的 Clash Meta for Android 纯净中立配置教程：涵盖官方 APK 下载校验、URL 订阅导入、自动更新设置、分应用代理与常见连接超时排查完整步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Clash Meta for Android 需要付费吗？",
+        "answer": "不需要。开源免费软件，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "sing-box-client-setup-guide",
+      "karing-ios-free-client-guide"
+    ]
+  },
+  {
+    "id": "tut-sing-box",
+    "slug": "sing-box-client-setup-guide",
+    "category": "tutorials",
+    "platform": [
+      "Android",
+      "iOS",
+      "macOS"
+    ],
+    "name": "sing-box",
+    "title": "2026 sing-box 官方客户端安装、远程配置导入与分流使用教程｜爱机场",
+    "description": "面向 Android、iOS 与 macOS 用户的 sing-box 纯净中立配置教程：涵盖官方客户端获取、兼容订阅转换与远程配置导入、TUN 接管设置及常见协议兼容排查步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。",
+    "officialUrl": "https://github.com/SagerNet/sing-box/releases",
+    "officialLabel": "前往 GitHub 官方下载",
+    "steps": [
+      "根据设备系统从 GitHub Releases 或 App Store 安装官方 sing-box 客户端。",
+      "在 Profiles 中选择 Create → Remote，填入服务商提供的 sing-box 专用订阅链接。",
+      "在 Dashboard 开启 Enabled 开关，并在 Groups 中按需切换节点。"
+    ],
+    "keywords": [
+      "sing-box",
+      "安卓客户端",
+      "iOS 客户端",
+      "远程配置"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-02T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "sing-box",
+    "overview": "面向 Android、iOS 与 macOS 用户的 sing-box 纯净中立配置教程：涵盖官方客户端获取、兼容订阅转换与远程配置导入、TUN 接管设置及常见协议兼容排查步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/SagerNet/sing-box/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/SagerNet/sing-box/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "sing-box 需要付费吗？",
+        "answer": "不需要。开源免费软件，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/SagerNet/sing-box/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/SagerNet/sing-box/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "karing-ios-free-client-guide",
+      "streisand-ios-free-client-guide"
+    ]
+  },
+  {
+    "id": "tut-karing-ios",
+    "slug": "karing-ios-free-client-guide",
+    "category": "tutorials",
+    "platform": [
+      "iOS",
+      "macOS",
+      "Windows",
+      "Android"
+    ],
+    "name": "Karing（免费）",
+    "title": "2026 Karing 免费开源客户端 iOS 外区下载与订阅配置完整教程｜爱机场",
+    "description": "面向 iOS 与全平台用户的 Karing 免费开源客户端配置教程：兼容 Clash 与 sing-box 订阅格式，涵盖外区 App Store 免费下载、订阅一键导入与分流规则设置步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://github.com/KaringX/karing/releases",
+    "officialLabel": "前往 GitHub / App Store 下载",
+    "steps": [
+      "登录外区 Apple ID 后在 App Store 搜索 Karing 免费下载，或从 GitHub Releases 获取安装包。",
+      "打开 App 进入「添加配置」，粘贴通用订阅链接并点击导入。",
+      "返回主界面开启连接开关，即可免费使用完整分流与延迟测速功能。"
+    ],
+    "keywords": [
+      "Karing",
+      "iOS 免费客户端",
+      "外区 Apple ID",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-03T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "karing",
+    "overview": "面向 iOS 与全平台用户的 Karing 免费开源客户端配置教程：兼容 Clash 与 sing-box 订阅格式，涵盖外区 App Store 免费下载、订阅一键导入与分流规则设置步骤，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://github.com/KaringX/karing/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://github.com/KaringX/karing/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Karing（免费） 需要付费吗？",
+        "answer": "不需要。开源免费软件，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/KaringX/karing/releases",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://github.com/KaringX/karing/releases",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "streisand-ios-free-client-guide",
+      "nextin-ios-free-client-guide"
+    ]
+  },
+  {
+    "id": "tut-streisand-ios",
+    "slug": "streisand-ios-free-client-guide",
+    "category": "tutorials",
+    "platform": [
+      "iOS"
+    ],
+    "name": "Streisand（免费）",
+    "title": "2026 Streisand iOS 免费代理客户端外区下载与订阅导入使用教程｜爱机场",
+    "description": "面向 iPhone 与 iPad 用户的 Streisand 免费客户端纯净教程：无需付费购买，登录外区 Apple ID 即可在 App Store 免费获取，支持主流协议与订阅一键导入，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://apps.apple.com/app/streisand/id6450534064",
+    "officialLabel": "前往 App Store 免费下载",
+    "steps": [
+      "在 iOS 设备登录外区 Apple ID，于 App Store 搜索 Streisand 免费下载安装。",
+      "打开应用点击右上角「+」号，选择「从剪贴板导入」或「添加订阅」。",
+      "选中导入的配置并点击顶部连接按钮，首次使用按提示允许添加 VPN 配置即可。"
+    ],
+    "keywords": [
+      "Streisand",
+      "iOS 免费客户端",
+      "小火箭平替",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-03T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "streisand",
+    "overview": "面向 iPhone 与 iPad 用户的 Streisand 免费客户端纯净教程：无需付费购买，登录外区 Apple ID 即可在 App Store 免费获取，支持主流协议与订阅一键导入，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://apps.apple.com/app/streisand/id6450534064",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://apps.apple.com/app/streisand/id6450534064",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Streisand（免费） 需要付费吗？",
+        "answer": "不需要。外区 App Store 免费下载，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/app/streisand/id6450534064",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/app/streisand/id6450534064",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "nextin-ios-free-client-guide",
+      "nextin-ios-free-client-guide"
+    ]
+  },
+  {
+    "id": "tut-nextin-ios",
+    "slug": "nextin-ios-free-client-guide",
+    "category": "tutorials",
+    "platform": [
+      "iOS"
+    ],
+    "name": "Nextin（免费）",
+    "title": "2026 Nextin iOS 免费客户端外区 App Store 下载与订阅配置教程｜爱机场",
+    "description": "面向 iPhone 与 iPad 用户的 Nextin 免费客户端纯净教程：登录外区 Apple ID 即可在 App Store 免费下载，支持通用订阅导入、规则分流与日常代理连接，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://apps.apple.com/search?term=Nextin",
+    "officialLabel": "前往 App Store 搜索下载",
+    "steps": [
+      "在 iOS 设备登录外区 Apple ID，打开 App Store 搜索并免费下载 Nextin。",
+      "进入应用订阅管理页面，粘贴服务商提供的通用订阅链接并完成更新。",
+      "返回首页选择可用节点并开启连接开关，按系统提示允许添加 VPN 配置即可。"
+    ],
+    "keywords": [
+      "Nextin",
+      "iOS 免费客户端",
+      "外区 Apple ID",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-03T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "nextin",
+    "overview": "面向 iPhone 与 iPad 用户的 Nextin 免费客户端纯净教程：登录外区 Apple ID 即可在 App Store 免费下载，支持通用订阅导入、规则分流与日常代理连接，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Nextin（免费） 需要付费吗？",
+        "answer": "不需要。外区 App Store 免费下载，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "nextin-ios-free-client-guide",
+      "clash-verge-rev-setup-guide"
+    ]
+  },
+  {
+    "id": "tut-nextin-ios",
+    "slug": "nextin-ios-free-client-guide",
+    "category": "tutorials",
+    "platform": [
+      "iOS"
+    ],
+    "name": "Nextin（免费）",
+    "title": "2026 Nextin iOS 免费客户端外区 App Store 下载与订阅配置教程｜爱机场",
+    "description": "面向 iPhone 与 iPad 用户的 Nextin 免费客户端纯净教程：登录外区 Apple ID 即可在 App Store 免费下载，支持通用订阅导入、规则分流与日常代理连接，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "officialUrl": "https://apps.apple.com/search?term=Nextin",
+    "officialLabel": "前往 App Store 搜索下载",
+    "steps": [
+      "在 iOS 设备登录外区 Apple ID，打开 App Store 搜索并免费下载 Nextin。",
+      "进入应用订阅管理页面，粘贴服务商提供的通用订阅链接并完成更新。",
+      "返回首页选择可用节点并开启连接开关，按系统提示允许添加 VPN 配置即可。"
+    ],
+    "keywords": [
+      "Nextin",
+      "iOS 免费客户端",
+      "外区 Apple ID",
+      "订阅导入"
+    ],
+    "publishStatus": "published",
+    "datePublished": "2026-12-03T10:00:00+08:00",
+    "dateModified": "2026-12-05T10:00:00+08:00",
+    "clientId": "nextin",
+    "overview": "面向 iPhone 与 iPad 用户的 Nextin 免费客户端纯净教程：登录外区 Apple ID 即可在 App Store 免费下载，支持通用订阅导入、规则分流与日常代理连接，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
+    "issues": [
+      {
+        "id": "issue-network",
+        "title": "网络连接异常或无法正常加载怎么处理？",
+        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "issue-config",
+        "title": "导入配置或参数识别失败怎么排查？",
+        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-pricing",
+        "question": "Nextin（免费） 需要付费吗？",
+        "answer": "不需要。外区 App Store 免费下载，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      },
+      {
+        "id": "faq-troubleshoot",
+        "question": "遇到连接超时或结果异常时第一步看哪里？",
+        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
+        "anchor": "#common-issues",
+        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
+        "sourceFetchedAt": "2026-12-05"
+      }
+    ],
+    "relatedSlugs": [
+      "clash-verge-rev-setup-guide",
+      "shadowrocket-ios-setup-guide"
+    ]
+  }
+]
