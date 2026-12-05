@@ -1,0 +1,35 @@
+{
+  "name": "aijichang-blog",
+  "type": "module",
+  "version": "2.0.0",
+  "description": "爱机场 - 基于 Layer 1/Layer 2 通用底座的简洁白底编辑风 SSG 站点",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-affiliate-redirects.mjs && vite build && node scripts/prerender.mjs && node scripts/verify-seo-strict.mjs && node scripts/check-site-links.mjs && node scripts/check-content-health.mjs && node scripts/check-article-structure.mjs",
+    "preview": "vite preview",
+    "gate:redirects": "node scripts/generate-affiliate-redirects.mjs",
+    "gate:seo": "node scripts/verify-seo-strict.mjs",
+    "gate:links": "node scripts/check-site-links.mjs",
+    "gate:health": "node scripts/check-content-health.mjs",
+    "gate:all": "node scripts/generate-affiliate-redirects.mjs && node scripts/verify-seo-strict.mjs && node scripts/check-site-links.mjs && node scripts/check-content-health.mjs",
+    "submit:indexnow": "node scripts/submit-indexnow.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}
