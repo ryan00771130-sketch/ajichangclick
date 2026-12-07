@@ -89,7 +89,8 @@ for (const post of posts.filter((p) => p.publishStatus === 'published')) {
 for (const tut of tutorials.filter((t) => t.publishStatus === 'published')) {
   const c = clients.find((x) => x.id === tut.clientId) || clients[0];
   const typeLabel = c.category === 'tool' ? '诊断工具' : '客户端';
-  const geoSummary = `${c.name}（${c.verifiedAt}核验）是一款适用于${c.platform.join('/')}的${c.pricingType}${typeLabel}，支持${c.supportedFormats.join('、')}，但不适用于${c.notSuitableFor}。`;
+  const statusText = c.dataStatus === 'unverified' ? '待核验' : `${c.verifiedAt}核验`;
+  const geoSummary = `${c.name}（${statusText}）是一款适用于${c.platform.join('/')}的${c.pricingType}${typeLabel}，支持${c.supportedFormats.join('、')}，但不适用于${c.notSuitableFor}。`;
   const stepsHtml = (tut.steps || []).map((s, idx) => `<h3 id="step-${idx + 1}">步骤 ${idx + 1}</h3><p>${s}</p>`).join('');
   const issuesHtml = (tut.issues || []).map((it) => `<h3 id="${it.id}">${it.title}</h3><p>${it.detail}（<a href="${it.sourceUrl}" target="_blank" rel="noopener noreferrer">参考官方文档</a>）</p>`).join('');
   const faqsHtml = (tut.faqs || []).map((fq) => `<h3 id="${fq.id}">${fq.question}</h3><p>${fq.answer} <a href="${fq.anchor}">查看排查步骤</a></p>`).join('');
@@ -100,7 +101,7 @@ for (const tut of tutorials.filter((t) => t.publishStatus === 'published')) {
   const mainHtml = `<main>
     <h1>${tut.title.split('｜')[0]}</h1>
     <p data-geo-summary>${geoSummary}</p>
-    <p>核验日期：${c.verifiedAt}（状态：${c.dataStatus}）· <a href="${c.officialUrl}" target="_blank" rel="noopener noreferrer">${tut.officialLabel || '官方入口'}</a></p>
+    <p>${c.dataStatus === 'unverified' ? '（待核验）' : `核验日期：${c.verifiedAt}`} · <a href="${c.officialUrl}" target="_blank" rel="noopener noreferrer">${tut.officialLabel || '官方入口'}</a></p>
     <h2 id="what-is-it">1. ${c.name} 是什么与适用场景</h2>
     <p>${tut.overview || tut.description}</p>
     <h2 id="platform-support">2. 2026 年支持平台与协议兼容对照表</h2>
@@ -136,6 +137,77 @@ for (const tut of tutorials.filter((t) => t.publishStatus === 'published')) {
   });
 }
 
+// Add matrix routes
+const brandsData = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/brands.json'), 'utf8')).filter(b => b.publishStatus === 'published');
+const todayStr = '2026-12-06';
+
+const matrixHubs = [
+  { path: '/ranking/', title: `机场排行榜 2027｜${site.siteName}`, description: `${brandsData.length}家机场参数指数、最低月付及单价排行榜。`, h1: '机场排行榜 2027' },
+  { path: '/tier-list/', title: `机场天梯榜 2027｜${site.siteName}`, description: `${brandsData.length}家机场按风险等级与参数分梯队。`, h1: '机场天梯榜 2027' },
+  { path: '/providers/', title: `机场品牌库｜${site.siteName}`, description: `已收录${brandsData.length}家品牌资料与核验日期。`, h1: '机场品牌库' },
+  { path: '/reviews/', title: `机场评测汇总｜${site.siteName}`, description: `全部${brandsData.length}家机场单页深度评测。`, h1: '机场评测汇总' },
+  { path: '/database/', title: `机场数据报告｜${site.siteName}`, description: `全站品牌与套餐统计数据报告。`, h1: '机场数据报告' },
+  { path: '/compare/', title: `机场对比表 2027｜${site.siteName}`, description: `品牌参数横评与一对一PK对比。`, h1: '机场对比表 2027' },
+  { path: '/recommend/', title: `分类推荐专题｜${site.siteName}`, description: `按预算、线路、设备与用途选机场。`, h1: '分类推荐专题' },
+];
+for (const h of matrixHubs) {
+  routes.push({ ...h, lastmod: todayStr });
+}
+
+for (const b of brandsData) {
+  routes.push({
+    path: `/reviews/${b.slug}/`,
+    title: `${b.name}机场评测 2027：套餐价格、线路与风险核验｜${site.siteName}`,
+    description: b.summary,
+    h1: `${b.name}机场评测`,
+    lastmod: b.verifiedAt || todayStr,
+  });
+}
+
+const topBrand = brandsData[0];
+for (let i = 1; i < brandsData.length; i++) {
+  const other = brandsData[i];
+  routes.push({
+    path: `/compare/${topBrand.slug}-vs-${other.slug}/`,
+    title: `${topBrand.name} vs ${other.name} 对比 2027｜${site.siteName}`,
+    description: `${topBrand.name}与${other.name}价格、参数指数与适用场景直接对比。`,
+    h1: `${topBrand.name} vs ${other.name}`,
+    lastmod: todayStr,
+  });
+}
+
+const topicSlugs = [
+  ['budget', '便宜机场推荐'], ['value', '性价比机场推荐'], ['dedicated-line', '专线机场推荐'],
+  ['premium', '高端机场推荐'], ['high-data', '大流量机场推荐'], ['ai', 'AI 机场推荐'],
+  ['pay-as-you-go', '按量付费机场推荐'], ['beginners', '新手机场推荐'], ['stable', '稳定机场推荐'],
+  ['clash', 'Clash 机场推荐'], ['iphone', 'iPhone 小火箭机场推荐'], ['multi-device', '不限设备机场推荐'],
+  ['monthly', '月付机场推荐'], ['yearly', '年付机场推荐'], ['streaming', '流媒体机场推荐'],
+  ['tiktok', 'TikTok 跨境机场推荐'], ['isp-optimized', '三网优化机场推荐'], ['backup', '备用机场推荐'],
+];
+for (const [slug, title] of topicSlugs) {
+  routes.push({
+    path: `/recommend/${slug}/`,
+    title: `${title} 2027｜${site.siteName}`,
+    description: `${title}：按公开参数与适用场景筛选。`,
+    h1: title,
+    lastmod: todayStr,
+  });
+}
+
+const channelLeaves = [
+  ['guides', '选购指南', ['how-to-choose', 'avoid-scams']],
+  ['wiki', '知识库', ['subscription', 'traffic-multiplier']],
+  ['network', '线路与节点', ['iepl', 'native-ip']],
+  ['ai', 'AI 工具专题', ['chatgpt', 'claude']],
+  ['issues', '故障排错', ['cannot-connect', 'slow-speed']],
+];
+for (const [ch, chName, leaves] of channelLeaves) {
+  routes.push({ path: `/${ch}/`, title: `${chName}｜${site.siteName}`, description: `${chName}专题文章列表。`, h1: chName, lastmod: todayStr });
+  for (const lf of leaves) {
+    routes.push({ path: `/${ch}/${lf}/`, title: `${chName} - ${lf}｜${site.siteName}`, description: `${chName}详细指南。`, h1: `${chName}指南`, lastmod: todayStr });
+  }
+}
+
 const sitemapUrls = [];
 for (const r of routes) {
   const canonical = `${site.domain}${r.path}`;
@@ -162,10 +234,25 @@ const notFoundHtml = template
   .replace('<div id="root"></div>', '<div id="root"><main><h1>404 页面未找到</h1></main></div>');
 fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf8');
 
-const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapUrls.map((u) => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n  </url>`).join('\n')}
-</urlset>
-`;
-fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf8');
-console.log(`[OK] Prerendered ${routes.length} routes + 404.html + sitemap.xml`);
+const writeUrlset = (filename, items) => {
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${items.map((u) => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n  </url>`).join('\n')}\n</urlset>\n`;
+  fs.writeFileSync(path.join(DIST_DIR, filename), xml, 'utf8');
+};
+
+const reviewsUrls = sitemapUrls.filter((u) => u.loc.includes('/reviews/') && !u.loc.endsWith('/reviews/'));
+const compareUrls = sitemapUrls.filter((u) => u.loc.includes('/compare/') && !u.loc.endsWith('/compare/'));
+const topicsUrls = sitemapUrls.filter((u) => u.loc.includes('/recommend/') && !u.loc.endsWith('/recommend/'));
+const guidesUrls = sitemapUrls.filter((u) => /\/(guides|wiki|network|ai|issues|tutorials)\/[^/]+\/$/.test(u.loc));
+const mainUrls = sitemapUrls.filter((u) => !reviewsUrls.includes(u) && !compareUrls.includes(u) && !topicsUrls.includes(u) && !guidesUrls.includes(u));
+
+writeUrlset('sitemap-main.xml', mainUrls);
+writeUrlset('sitemap-reviews.xml', reviewsUrls);
+writeUrlset('sitemap-compare.xml', compareUrls);
+writeUrlset('sitemap-topics.xml', topicsUrls);
+writeUrlset('sitemap-guides.xml', guidesUrls);
+
+const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['sitemap-main.xml', 'sitemap-reviews.xml', 'sitemap-compare.xml', 'sitemap-topics.xml', 'sitemap-guides.xml']
+  .map((f) => `  <sitemap>\n    <loc>${site.domain}/${f}</loc>\n    <lastmod>${todayStr}</lastmod>\n  </sitemap>`)
+  .join('\n')}\n</sitemapindex>\n`;
+fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapIndexXml, 'utf8');
+console.log(`[OK] Prerendered ${routes.length} routes + 404.html + 5-part sitemap.xml`);

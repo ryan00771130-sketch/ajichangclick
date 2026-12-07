@@ -1,0 +1,8 @@
+[
+  {
+    "date": "2026-12-05",
+    "brandId": "brand-alpha",
+    "type": "rule",
+    "summary": "核验示例服务 Alpha 基础月付套餐重置规则为购买日顺延 30 天。"
+  }
+]

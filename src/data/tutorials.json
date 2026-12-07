@@ -14,9 +14,12 @@
     "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
     "officialLabel": "前往 GitHub 官方下载",
     "steps": [
-      "前往官方 GitHub Releases 页面下载对应系统架构（Windows x64 / macOS Apple Silicon）的安装包。",
-      "安装并启动客户端后，进入左侧「订阅」栏，粘贴服务商提供的通用订阅链接并点击导入。",
-      "在「设置」中开启「系统代理」；如需接管终端或游戏流量，建议开启「TUN 模式」并安装服务模式。"
+      "第 1 步（准备）：确认电脑系统为 Windows 10/11 或 macOS 12+，提前在服务商后台复制好「Clash 订阅链接」。",
+      "第 2 步（下载）：点击本页顶部「前往 GitHub 官方下载」，Windows 选 x64-setup.exe，Mac 芯片选 arm64.dmg（Intel 选 x64.dmg）。",
+      "第 3 步（安装）：双击安装包完成安装；macOS 首次打开如提示未知开发者，请在「系统设置 → 隐私与安全性」中允许打开。",
+      "第 4 步（导入订阅）：打开软件点击左侧「订阅」，把复制的订阅链接粘贴到顶部输入框，点击「导入」并等待节点列表出现。",
+      "第 5 步（开启代理）：进入左侧「设置」，打开「系统代理」开关；如需玩游戏或终端代理，建议同时开启「TUN 模式」。",
+      "第 6 步（选节点测试）：回到「代理」页面选择「规则」模式，点击延迟测试图标，挑一个延迟最低的绿色节点即可开始使用。"
     ],
     "keywords": [
       "Clash Verge Rev",
@@ -81,9 +84,12 @@
     "officialUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
     "officialLabel": "前往 App Store 官方下载",
     "steps": [
-      "在 iOS 设备登录合规外区 Apple ID，通过 App Store 搜索并下载 Shadowrocket。",
-      "打开 App 后点击右上角「+」号，类型选择 Subscribe，粘贴通用订阅链接并保存。",
-      "将「全局路由」设置为「配置」，点击首页连通性测试确认节点可用后开启开关。"
+      "第 1 步（准备外区 ID）：准备一个合规的非国区 Apple ID（如美区、港区），切勿在系统「设置」里登录陌生共享账号，只在 App Store 登录。",
+      "第 2 步（下载安装）：打开 App Store 右上角头像退出国区账号并登录外区 ID，搜索「Shadowrocket」完成购买下载。",
+      "第 3 步（复制订阅）：用 Safari 浏览器登录服务商后台，找到「一键导入 Shadowrocket」或直接复制「通用订阅链接」。",
+      "第 4 步（导入节点）：打开 Shadowrocket 点击右上角「+」号，类型选择「Subscribe」，粘贴订阅链接后点击右上角「完成」。",
+      "第 5 步（设置路由）：在首页将「全局路由」设置为「配置」（日常推荐，自动分流国内外网站）。",
+      "第 6 步（连接使用）：点击底部的「连通性测试」选一个延迟正常的节点，打开顶部「未连接」开关并允许添加 VPN 配置即可上网。"
     ],
     "keywords": [
       "Shadowrocket",
@@ -656,9 +662,12 @@
     "officialUrl": "https://github.com/mihomo-party-org/clash-party/releases",
     "officialLabel": "前往 GitHub 官方下载",
     "steps": [
-      "前往官方 GitHub Releases 页面下载对应系统版本的 Clash Party 安装包。",
-      "启动后在「订阅管理」中粘贴服务商提供的 Clash 订阅链接并更新。",
-      "在「设置」中按需开启系统代理或虚拟网卡（TUN）模式，确认状态正常即可使用。"
+      "第 1 步（准备）：确认电脑已关闭其他冲突的代理软件，并在服务商后台复制好 Clash 订阅链接。",
+      "第 2 步（下载）：点击本页顶部「前往 GitHub 官方下载」，根据系统下载 Windows 安装包或 macOS DMG 安装包。",
+      "第 3 步（安装）：按向导完成安装并启动 Clash Party（Mihomo Party），界面开箱即用无需额外配置内核。",
+      "第 4 步（导入订阅）：在左侧导航点击「订阅管理」，将订阅链接粘贴到输入框并点击「导入」。",
+      "第 5 步（开启代理）：在首页或左侧开关中开启「系统代理」，需要全局接管时再开启「虚拟网卡（TUN）」。",
+      "第 6 步（切换节点）：进入「代理」页，保持「规则模式」，测速后选择低延迟节点即可正常访问。"
     ],
     "keywords": [
       "Clash Party",
@@ -726,9 +735,12 @@
     "officialUrl": "https://github.com/KaringX/clashmi/releases",
     "officialLabel": "前往 GitHub 官方下载",
     "steps": [
-      "在 GitHub Releases 选择对应平台（Windows / macOS / Android APK）下载安装。",
-      "打开 Clash Mi 进入「配置」页，粘贴通用订阅链接并拉取节点列表。",
-      "返回首页选择「规则」模式并开启连接开关，即可自动分流国内外流量。"
+      "第 1 步（准备）：确认设备系统（Windows / macOS / Android / iOS），提前准备好通用订阅链接。",
+      "第 2 步（下载）：点击顶部官方下载链接，桌面端下载对应安装包，安卓下载 arm64-v8a.apk。",
+      "第 3 步（安装）：完成安装并打开 Clash Mi，首次运行按系统提示授予网络或存储权限。",
+      "第 4 步（导入订阅）：进入「配置」页面，选择「添加配置」，粘贴订阅链接并点击保存更新。",
+      "第 5 步（选择模式）：回到首页确认代理模式为「规则（Rule）」，保证国内直连、海外走代理。",
+      "第 6 步（启动连接）：点击主界面连接按钮，安卓/iOS 首次会弹出 VPN 授权确认，点击「允许」即可使用。"
     ],
     "keywords": [
       "Clash Mi",
@@ -793,9 +805,12 @@
     "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases",
     "officialLabel": "前往 GitHub 官方下载",
     "steps": [
-      "从 GitHub Releases 下载最新 arm64-v8a 架构 APK 并完成安装。",
-      "点击「配置」→「新配置」→「从 URL 导入」，填入订阅链接并保存。",
-      "回到主界面选中刚导入的配置，点击「已停止」按钮启动代理服务。"
+      "第 1 步（准备）：在安卓手机上提前复制好服务商提供的 Clash 订阅链接。",
+      "第 2 步（下载）：点击顶部「前往 GitHub 官方下载」，选择文件名带 arm64-v8a-release.apk 的最新安装包。",
+      "第 3 步（安装）：点击 APK 安装（若系统提示未知来源应用，按提示开启「允许安装未知应用」）。",
+      "第 4 步（导入订阅）：打开 App 点击「配置」→「新配置」→「从 URL 导入」，粘贴订阅链接，名称随意填写，点击右上角保存。",
+      "第 5 步（选中配置）：返回「配置」列表，点击刚刚导入的配置使其处于选中状态（左侧高亮）。",
+      "第 6 步（启动使用）：回到首页点击顶部的「已停止」按钮启动服务，首次启动点击「确定」授予 VPN 权限即可。"
     ],
     "keywords": [
       "Clash Meta for Android",
@@ -862,9 +877,12 @@
     "officialUrl": "https://github.com/SagerNet/sing-box/releases",
     "officialLabel": "前往 GitHub 官方下载",
     "steps": [
-      "根据设备系统从 GitHub Releases 或 App Store 安装官方 sing-box 客户端。",
-      "在 Profiles 中选择 Create → Remote，填入服务商提供的 sing-box 专用订阅链接。",
-      "在 Dashboard 开启 Enabled 开关，并在 Groups 中按需切换节点。"
+      "第 1 步（准备）：确认服务商后台提供 sing-box 专用订阅链接（若只有 Clash 链接需先转换格式）。",
+      "第 2 步（下载安装）：点击顶部官方入口，Android 下载 APK，iOS/macOS 通过 App Store 免费安装 sing-box。",
+      "第 3 步（新建配置）：打开 App 切换到「Profiles」标签，点击「New Profile」。",
+      "第 4 步（导入远程）：Type 选择「Remote」，在 URL 栏粘贴 sing-box 订阅链接并点击右上角「Create」。",
+      "第 5 步（启用服务）：回到「Dashboard」页，打开「Enabled」总开关并允许系统添加 VPN 配置。",
+      "第 6 步（选择节点）：在「Groups」中展开节点分组，点击测试延迟后选择可用节点即可。"
     ],
     "keywords": [
       "sing-box",
@@ -932,9 +950,12 @@
     "officialUrl": "https://github.com/KaringX/karing/releases",
     "officialLabel": "前往 GitHub / App Store 下载",
     "steps": [
-      "登录外区 Apple ID 后在 App Store 搜索 Karing 免费下载，或从 GitHub Releases 获取安装包。",
-      "打开 App 进入「添加配置」，粘贴通用订阅链接并点击导入。",
-      "返回主界面开启连接开关，即可免费使用完整分流与延迟测速功能。"
+      "第 1 步（准备）：iOS 用户需先在 App Store 切换为外区 Apple ID；桌面与安卓用户可直接从 GitHub 下载。",
+      "第 2 步（下载安装）：在 App Store 搜索「Karing」免费下载，或通过本页顶部链接获取对应系统安装包。",
+      "第 3 步（初始化）：首次打开 Karing 按引导选择简体中文与默认分流地区（中国大陆）。",
+      "第 4 步（导入订阅）：点击「添加配置」→「从剪贴板导入」或「添加订阅链接」，粘贴服务商订阅并保存。",
+      "第 5 步（开启连接）：返回主界面，点击顶部大开关启动代理，iOS 首次使用需输入锁屏密码允许添加 VPN。",
+      "第 6 步（节点测速与切换）：点击主界面当前节点名称，运行延迟测试后选择绿色低延迟节点即可。"
     ],
     "keywords": [
       "Karing",
@@ -999,9 +1020,12 @@
     "officialUrl": "https://apps.apple.com/app/streisand/id6450534064",
     "officialLabel": "前往 App Store 免费下载",
     "steps": [
-      "在 iOS 设备登录外区 Apple ID，于 App Store 搜索 Streisand 免费下载安装。",
-      "打开应用点击右上角「+」号，选择「从剪贴板导入」或「添加订阅」。",
-      "选中导入的配置并点击顶部连接按钮，首次使用按提示允许添加 VPN 配置即可。"
+      "第 1 步（准备）：在 App Store 登录外区 Apple ID（切勿在手机系统设置里登录）。",
+      "第 2 步（下载安装）：在 App Store 搜索「Streisand」点击「获取」免费下载并安装。",
+      "第 3 步（复制订阅）：在手机浏览器打开服务商后台，复制「通用订阅链接」。",
+      "第 4 步（导入订阅）：打开 Streisand 点击右上角「+」号，选择「从剪贴板导入」或手动添加订阅。",
+      "第 5 步（检查模式）：确保首页模式为「规则」或「分流」，避免所有国内流量都走代理。",
+      "第 6 步（开启使用）：点击顶部连接开关，按提示允许添加 VPN 配置，测速后挑选低延迟节点即可。"
     ],
     "keywords": [
       "Streisand",
@@ -1066,9 +1090,12 @@
     "officialUrl": "https://apps.apple.com/search?term=Nextin",
     "officialLabel": "前往 App Store 搜索下载",
     "steps": [
-      "在 iOS 设备登录外区 Apple ID，打开 App Store 搜索并免费下载 Nextin。",
-      "进入应用订阅管理页面，粘贴服务商提供的通用订阅链接并完成更新。",
-      "返回首页选择可用节点并开启连接开关，按系统提示允许添加 VPN 配置即可。"
+      "第 1 步（准备）：在 App Store 登录外区 Apple ID，并提前复制好服务商的通用订阅链接。",
+      "第 2 步（下载安装）：点击顶部入口或在 App Store 搜索「Nextin」免费下载安装。",
+      "第 3 步（导入订阅）：打开 Nextin 进入订阅管理，粘贴通用订阅链接并点击更新。",
+      "第 4 步（选择分流）：确认分流模式设置为自动规则分流，保证国内网站直连。",
+      "第 5 步（授权 VPN）：点击首页连接开关，首次使用按系统弹窗允许添加 VPN 配置。",
+      "第 6 步（切换节点）：在节点列表中测试延迟并选择可用节点，即可正常访问海外网络。"
     ],
     "keywords": [
       "Nextin",
@@ -1118,73 +1145,6 @@
     "relatedSlugs": [
       "nextin-ios-free-client-guide",
       "clash-verge-rev-setup-guide"
-    ]
-  },
-  {
-    "id": "tut-nextin-ios",
-    "slug": "nextin-ios-free-client-guide",
-    "category": "tutorials",
-    "platform": [
-      "iOS"
-    ],
-    "name": "Nextin（免费）",
-    "title": "2026 Nextin iOS 免费客户端外区 App Store 下载与订阅配置教程｜爱机场",
-    "description": "面向 iPhone 与 iPad 用户的 Nextin 免费客户端纯净教程：登录外区 Apple ID 即可在 App Store 免费下载，支持通用订阅导入、规则分流与日常代理连接，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
-    "officialUrl": "https://apps.apple.com/search?term=Nextin",
-    "officialLabel": "前往 App Store 搜索下载",
-    "steps": [
-      "在 iOS 设备登录外区 Apple ID，打开 App Store 搜索并免费下载 Nextin。",
-      "进入应用订阅管理页面，粘贴服务商提供的通用订阅链接并完成更新。",
-      "返回首页选择可用节点并开启连接开关，按系统提示允许添加 VPN 配置即可。"
-    ],
-    "keywords": [
-      "Nextin",
-      "iOS 免费客户端",
-      "外区 Apple ID",
-      "订阅导入"
-    ],
-    "publishStatus": "published",
-    "datePublished": "2026-12-03T10:00:00+08:00",
-    "dateModified": "2026-12-05T10:00:00+08:00",
-    "clientId": "nextin",
-    "overview": "面向 iPhone 与 iPad 用户的 Nextin 免费客户端纯净教程：登录外区 Apple ID 即可在 App Store 免费下载，支持通用订阅导入、规则分流与日常代理连接，附带常见连接超时排查、分流规则建议与官方安全下载校验指引，帮助新手快速完成配置并避免隐私泄漏风险。提供完整步骤参考。",
-    "issues": [
-      {
-        "id": "issue-network",
-        "title": "网络连接异常或无法正常加载怎么处理？",
-        "detail": "请先确认本地网络与代理状态正常，并检查系统时间是否与网络时间同步，避免因握手或解析异常导致连接失败。",
-        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
-        "sourceFetchedAt": "2026-12-05"
-      },
-      {
-        "id": "issue-config",
-        "title": "导入配置或参数识别失败怎么排查？",
-        "detail": "请核对所使用的配置格式是否与当前版本兼容，必要时从官方发布页重新获取最新稳定版本。",
-        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
-        "sourceFetchedAt": "2026-12-05"
-      }
-    ],
-    "faqs": [
-      {
-        "id": "faq-pricing",
-        "question": "Nextin（免费） 需要付费吗？",
-        "answer": "不需要。外区 App Store 免费下载，可通过本页顶部官方入口获取。 如遇异常请参考第 4 节排查。",
-        "anchor": "#common-issues",
-        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
-        "sourceFetchedAt": "2026-12-05"
-      },
-      {
-        "id": "faq-troubleshoot",
-        "question": "遇到连接超时或结果异常时第一步看哪里？",
-        "answer": "建议先核对本地代理开关与系统时间，再对照第 4 节排查步骤逐项检查。",
-        "anchor": "#common-issues",
-        "sourceUrl": "https://apps.apple.com/search?term=Nextin",
-        "sourceFetchedAt": "2026-12-05"
-      }
-    ],
-    "relatedSlugs": [
-      "clash-verge-rev-setup-guide",
-      "shadowrocket-ios-setup-guide"
     ]
   }
 ]

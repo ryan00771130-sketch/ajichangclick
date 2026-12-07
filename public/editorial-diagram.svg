@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" fill="none">
+  <rect width="560" height="360" fill="#FAFAFA" />
+  <rect x="24" y="24" width="512" height="312" rx="2" fill="#FFFFFF" stroke="#E5E5E5" />
+  <text x="48" y="64" fill="#171717" font-family="sans-serif" font-size="14" font-weight="600">核验流程与数据口径</text>
+  <line x1="48" y1="82" x2="512" y2="82" stroke="#F5F5F5" />
+  <rect x="48" y="106" width="212" height="64" rx="2" fill="#FAFAFA" stroke="#E5E5E5" />
+  <text x="64" y="132" fill="#171717" font-family="sans-serif" font-size="13" font-weight="500">01 · 公开资费核验</text>
+  <text x="64" y="152" fill="#737373" font-family="sans-serif" font-size="11">月付 / 年付 / 不限时实付</text>
+  <rect x="300" y="106" width="212" height="64" rx="2" fill="#FAFAFA" stroke="#E5E5E5" />
+  <text x="316" y="132" fill="#171717" font-family="sans-serif" font-size="13" font-weight="500">02 · 隐藏规则拆解</text>
+  <text x="316" y="152" fill="#737373" font-family="sans-serif" font-size="11">重置周期 / 倍率 / 并发设备</text>
+  <rect x="48" y="198" width="212" height="64" rx="2" fill="#FAFAFA" stroke="#E5E5E5" />
+  <text x="64" y="224" fill="#171717" font-family="sans-serif" font-size="13" font-weight="500">03 · 客户端兼容</text>
+  <text x="64" y="244" fill="#737373" font-family="sans-serif" font-size="11">Clash / Shadowrocket 实操</text>
+  <rect x="300" y="198" width="212" height="64" rx="2" fill="#171717" />
+  <text x="316" y="224" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="500">04 · 透明选型参考</text>
+  <text x="316" y="244" fill="#A3A3A3" font-family="sans-serif" font-size="11">明确适用与不适用边界</text>
+  <text x="48" y="304" fill="#A3A3A3" font-family="sans-serif" font-size="11">数据状态严格区分：品牌资料 / 待核验 · 绝不虚构主观测速</text>
+</svg>
